@@ -1,17 +1,17 @@
 @font-face {
   font-family: "Cormorant Garamond";
-  src: url("assets/fonts/CormorantGaramond_400Regular.woff") format("woff");
+  src: url("CormorantGaramond_400Regular.woff") format("woff");
   font-display: swap;
 }
 @font-face {
   font-family: "Cormorant Garamond";
-  src: url("assets/fonts/CormorantGaramond_400Regular_Italic.woff") format("woff");
+  src: url("CormorantGaramond_400Regular_Italic.woff") format("woff");
   font-style: italic;
   font-display: swap;
 }
 @font-face {
   font-family: "DM Sans";
-  src: url("assets/fonts/DMSans_400Regular.woff") format("woff");
+  src: url("DMSans_400Regular.woff") format("woff");
   font-display: swap;
 }
 
@@ -51,7 +51,7 @@ h2 { font-size: clamp(2.45rem, 3.8vw, 3.65rem); color: var(--green); letter-spac
 .brand { display: flex; align-items: center; gap: .77rem; text-decoration: none; }
 .brand-mark, .brand-name {
   display: block;
-  background: url("assets/zarva-house.webp") no-repeat;
+  background: url("zarva-house.webp") no-repeat;
 }
 .brand-mark { width: clamp(4rem, 5.25vw, 5.15rem); aspect-ratio: 550/435; background-size: 322.545% auto; background-position: 49.5% 15.9%; }
 .brand-name { width: clamp(11.45rem, 15.3vw, 14.5rem); aspect-ratio: 1620/305; background-size: 109.506% auto; background-position: 50% 89.4%; }
