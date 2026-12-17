@@ -1,311 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zarva House Publishing</title>
-<meta name="claude:search" content="Website for Zarva House Publishing (Zarva House), an independent publishing house for plain-language psychology and self-help books. Visitors browse the book series and selected titles, meet the authors, read about the press, and find how to send an author inquiry. Deep evergreen and gold design with an illustrated house of books among pine trees at dusk.">
-<meta name="description" content="Zarva House Publishing is an independent publisher of plain-language psychology books, including the Why Can't I Just..., Made Plain, and What I Tell My Clients series.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--pine:#173b33;--pine2:#0f2a24;--gold:#f2b544;--bg:light-dark(#ffffff,#0e1a17);--ink:light-dark(#16201d,#e8efe9);--soft:light-dark(#4b5a55,#a9b8b1);--panel:light-dark(#eef3ef,#15241f);--rule:light-dark(#d9e2dc,#24362f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;line-height:1.08;margin:0}
-a{color:inherit}
-.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin-inline:auto}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zarva House Publishing | Psychology &amp; Mental Health Books</title>
+  <meta name="description" content="Zarva House Publishing is a publishing house based in East Texas specializing in nonfiction about psychology, mental health, relationships, and personal development.">
+  <meta name="theme-color" content="#faf8f1">
+  <link rel="canonical" href="https://zarvahouse.com/">
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zarva House Publishing">
+  <meta property="og:title" content="Zarva House Publishing">
+  <meta property="og:description" content="A publishing house in East Texas devoted to psychology and the human experience.">
+  <meta property="og:url" content="https://zarvahouse.com/">
+  <meta property="og:image" content="https://zarvahouse.com/assets/library.webp">
+  <meta property="og:image:alt" content="An open book in the afternoon light of a library.">
+  <link rel="preload" href="assets/fonts/CormorantGaramond_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Zarva House Publishing",
+      "url": "https://zarvahouse.com/",
+      "logo": "https://zarvahouse.com/assets/zarva-house.webp",
+      "email": "info@zarvahouse.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      }
+    }
+  </script>
 </head>
-<body>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a href="#home" class="brand" aria-label="Zarva House Publishing home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name" aria-hidden="true"></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+        <span class="menu-lines" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#publications">What We Publish</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<style>
-nav{background:var(--pine2);color:#fff;position:sticky;top:0;z-index:5;padding-inline:max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
-nav .brand{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:600;text-decoration:none;display:flex;align-items:center;gap:10px}
-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
-nav ul a{display:inline-block;padding:10px 12px;text-decoration:none;font-size:15px;color:#dbe7e1;border-radius:6px}
-nav ul a:hover,nav ul a:focus-visible{color:#fff;background:#ffffff14;outline:none}
-</style>
-<nav aria-label="Main">
-  <div class="wrap">
-    <a class="brand" href="#top">
-      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 12 13 3l10 9v11H3z" fill="#f2b544"/><rect x="7" y="14" width="3" height="9" fill="#173b33"/><rect x="11.5" y="14" width="3" height="9" fill="#173b33"/><rect x="16" y="14" width="3" height="9" fill="#173b33"/></svg>
-      Zarva House
-    </a>
-    <ul>
-      <li><a href="#series">Series</a></li>
-      <li><a href="#books">Books</a></li>
-      <li><a href="#authors">Authors</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<style>
-.hero{background:linear-gradient(180deg,var(--pine2) 0%,var(--pine) 100%);color:#fff;padding-block:clamp(36px,5vw,72px) 0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:end}
-.hero h1{font-size:clamp(40px,5.6vw,64px);margin-bottom:20px}
-.hero p{font-size:clamp(17px,1.6vw,20px);color:#d6e4dd;max-width:34ch;margin:0 0 28px}
-.hero .copy{padding-bottom:clamp(36px,5vw,72px)}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
-.btn.gold{background:var(--gold);color:#1d1606}
-.btn.line{border:1.5px solid #ffffff66;color:#fff}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.art svg{display:block;width:100%;height:auto}
-@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:0}}
-</style>
-<header class="hero band" id="top">
-  <div class="wrap">
-    <div class="copy">
-      <h1>Zarva House Publishing</h1>
-      <p>An independent publishing house for plain-language psychology books: clear, practical, and clinically grounded, in print and ebook.</p>
-      <div class="btns">
-        <a class="btn gold" href="#series">See our books</a>
-        <a class="btn line" href="https://www.amazon.com/s?k=Dr.+Dan+Boynton&i=stripbooks">Shop on Amazon</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <img class="library" src="assets/library.webp" width="2022" height="778" fetchpriority="high" alt="">
+      <div class="wrap">
+        <h1 id="headline">Psychology <em>and the</em> <span>Human Experience</span></h1>
+        <div class="rule" aria-hidden="true"></div>
+        <p>Thoughtful nonfiction. Meaningful perspectives.</p>
       </div>
+    </section>
+
+    <section id="about" class="about wrap" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">About Zarva House</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <p>Based in East Texas, Zarva House Publishing specializes in nonfiction about psychology, mental health, and personal development.</p>
+        <p>Some readers open a book looking for words to describe something they’ve felt for years. Others want to understand someone they love. We publish for both.</p>
+      </div>
+      <img class="landscape" src="assets/piney-woods.webp" alt="A winding creek passes beneath spreading oaks and scattered pines in the East Texas Piney Woods." width="1350" height="730">
+    </section>
+
+    <section id="publications" class="subjects" aria-labelledby="subjects-title">
+      <div class="wrap">
+        <h2 id="subjects-title">What We Publish</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <div class="topics">
+          <div>
+            <h3>Psychology &amp; Mental Health</h3>
+            <p>Books that explain how conditions such as ADHD, anxiety, and depression can shape an ordinary day at home, at school, or at work.</p>
+          </div>
+          <div>
+            <h3>Parenting &amp; Relationships</h3>
+            <p>Perspectives on family life, from helping a child through a difficult moment to deciding when to step back as a parent of an adult.</p>
+          </div>
+          <div>
+            <h3>Personal Development</h3>
+            <p>Practical guides to the habits we struggle to change, the losses we carry, and the choices we face when familiar routines fall apart.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <h2 id="contact-title">Contact the Press</h2>
+        <dl class="directory">
+          <div>
+            <dt>Readers<span>Book questions and feedback</span></dt>
+            <dd><a class="email" href="mailto:readers@zarvahouse.com">readers@zarvahouse.com</a></dd>
+          </div>
+          <div>
+            <dt>Authors<span>Publishing inquiries and book proposals</span></dt>
+            <dd><a class="email" href="mailto:authors@zarvahouse.com">authors@zarvahouse.com</a></dd>
+          </div>
+          <div>
+            <dt>General Inquiries<span>Booksellers, libraries, media, rights and permissions</span></dt>
+            <dd><a class="email" href="mailto:info@zarvahouse.com">info@zarvahouse.com</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <p>© <span id="copyright-year">2026</span> Zarva House Publishing. All rights reserved.</p>
+      <p>East Texas, United States</p>
     </div>
-    <div class="art">
-      <svg viewBox="0 0 640 440" role="img" aria-label="A house built of books, its windows lit, among pine trees at dusk">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4a40"/><stop offset="1" stop-color="#2f6152"/></linearGradient>
-          <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#f2b544"/></linearGradient>
-          <clipPath id="c"><rect width="640" height="440" rx="18"/></clipPath>
-        </defs>
-        <g clip-path="url(#c)">
-          <rect width="640" height="440" fill="url(#sky)"/>
-          <circle cx="520" cy="84" r="30" fill="#f6dfa8" opacity=".9"/>
-          <circle cx="532" cy="78" r="28" fill="#2a5a4c"/>
-          <g fill="#2a5a4c" opacity=".75">
-            <path d="M20 440 70 250 120 440z"/><path d="M90 440 150 200 210 440z"/><path d="M470 440 525 230 580 440z"/><path d="M560 440 610 260 660 440z"/>
-          </g>
-          <path d="M0 360q160-40 320-12t320-8V440H0z" fill="#20493f"/>
-          <g fill="#143a31">
-            <path d="M-10 440 40 290 90 440z"/><path d="M40 440 100 270 160 440z"/><path d="M500 440 560 280 620 440z"/><path d="M580 440 625 310 670 440z"/>
-          </g>
-          <ellipse cx="322" cy="414" rx="190" ry="14" fill="#0f2a24" opacity=".55"/>
-          <path d="M182 196 322 96l140 100z" fill="#7c2f2a"/>
-          <path d="M322 96l140 100H322z" fill="#5e211e"/>
-          <rect x="300" y="122" width="44" height="30" rx="3" fill="url(#glow)"/>
-          <rect x="196" y="196" width="252" height="10" fill="#e9e3d6"/>
-          <g>
-            <rect x="196" y="206" width="30" height="204" fill="#d8673a"/><rect x="226" y="214" width="26" height="196" fill="#e9e3d6"/>
-            <rect x="252" y="206" width="34" height="204" fill="#3b7d6b"/><rect x="286" y="220" width="22" height="190" fill="#f2b544"/>
-            <rect x="308" y="206" width="30" height="204" fill="#2c5d8a"/><rect x="338" y="212" width="26" height="198" fill="#e9e3d6"/>
-            <rect x="364" y="206" width="34" height="204" fill="#8b3a52"/><rect x="398" y="216" width="22" height="194" fill="#d8673a"/>
-            <rect x="420" y="206" width="28" height="204" fill="#3b7d6b"/>
-          </g>
-          <g fill="#00000022"><rect x="196" y="206" width="252" height="8"/></g>
-          <g fill="#ffffff55"><rect x="198" y="236" width="26" height="3"/><rect x="254" y="236" width="30" height="3"/><rect x="310" y="236" width="26" height="3"/><rect x="366" y="236" width="30" height="3"/><rect x="422" y="236" width="24" height="3"/><rect x="198" y="370" width="26" height="3"/><rect x="254" y="370" width="30" height="3"/><rect x="310" y="370" width="26" height="3"/><rect x="366" y="370" width="30" height="3"/><rect x="422" y="370" width="24" height="3"/></g>
-          <rect x="226" y="262" width="52" height="46" rx="3" fill="#123029"/><rect x="230" y="266" width="44" height="38" rx="2" fill="url(#glow)"/>
-          <rect x="366" y="262" width="52" height="46" rx="3" fill="#123029"/><rect x="370" y="266" width="44" height="38" rx="2" fill="url(#glow)"/>
-          <path d="M300 410v-62a22 22 0 0 1 44 0v62z" fill="#123029"/><path d="M305 410v-60a17 17 0 0 1 34 0v60z" fill="#f2b544" opacity=".9"/>
-          <path d="M252 308 230 410h52z" fill="#f2b54418"/><path d="M392 308l-22 102h52z" fill="#f2b54418"/>
-        </g>
-      </svg>
-    </div>
-  </div>
-</header>
-
-<style>
-.intro{background:var(--bg)}
-.intro .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
-.intro div h3{font-size:22px;margin-bottom:8px}
-.intro div p{margin:0;color:var(--soft)}
-.intro .num{font-family:Fraunces,Georgia,serif;font-size:44px;color:var(--pine);line-height:1;margin-bottom:6px}
-:root[data-theme=dark] .intro .num{color:var(--gold)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .intro .num{color:var(--gold)}}
-@media(max-width:760px){.intro .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="intro band" aria-label="What Zarva House publishes">
-  <div class="wrap">
-    <div><div class="num">3</div><h3>Book series</h3><p>Each series takes a different way in: a single stuck pattern, a full condition explained, or one idea worth carrying with you.</p></div>
-    <div><div class="num">40+</div><h3>Titles and growing</h3><p>Short, practical books on anxiety, ADHD, OCD, self-sabotage, grief, anger, and the habits that keep people stuck.</p></div>
-    <div><div class="num">2</div><h3>Formats</h3><p>Paperback and ebook, distributed through Amazon and major online retailers.</p></div>
-  </div>
-</section>
-
-<style>
-.series{background:var(--panel)}
-.series h2,.books h2,.author h2,.contact h2{font-size:clamp(32px,4vw,46px);margin-bottom:12px}
-.lede{color:var(--soft);max-width:60ch;margin:0 0 36px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{background:var(--bg);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.card .top{padding:22px 24px;color:#fff;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end}
-.card .top h3{font-size:26px}
-.card .top span{font-size:14px;opacity:.85;margin-top:6px}
-.card .body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
-.card .body p{margin:0;color:var(--soft)}
-.card ul{margin:0;padding-left:18px;font-size:15px}
-.card li{margin-bottom:4px}
-@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="series band" id="series">
-  <div class="wrap">
-    <h2>The series</h2>
-    <p class="lede">Our list is organized into series, each with its own approach. Every book explains what is going on clearly, then gives the reader something they can actually use.</p>
-    <div class="cards" id="cards"></div>
-  </div>
-</section>
-
-<style>
-.books .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:22px}
-.book{display:flex;flex-direction:column;gap:10px}
-.cover{aspect-ratio:2/3;border-radius:4px 8px 8px 4px;padding:16px 14px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;box-shadow:inset 6px 0 0 #00000030,0 10px 22px -12px #0008}
-.cover b{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:19px;line-height:1.15}
-.cover small{font-size:12px;opacity:.85}
-.book .t{font-size:15px;font-weight:600;line-height:1.35}
-.book .s{font-size:14px;color:var(--soft)}
-.note{font-size:14px;color:var(--soft);margin-top:28px}
-</style>
-<section class="books band" id="books">
-  <div class="wrap">
-    <h2>Selected titles</h2>
-    <p class="lede">Recent and forthcoming titles from the Zarva House list.</p>
-    <div class="grid" id="grid"></div>
-    <p class="note">Covers shown are simple placeholders until the real cover images are added.</p>
-  </div>
-</section>
-
-<style>
-.authors .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.acard{border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}
-.acard.feat{background:var(--panel)}
-.acard.open{border:2px dashed var(--rule)}
-.acard h3{font-size:26px}
-.acard .role{font-size:15px;color:var(--soft);margin-top:-6px}
-.acard p{margin:0;color:var(--soft)}
-.acard .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
-.acard .links a{font-weight:600}
-.badge{align-self:flex-start;font-size:13px;font-weight:600;background:var(--pine);color:#fff;border-radius:999px;padding:4px 12px}
-@media(max-width:800px){.authors .row{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="authors band" id="authors">
-  <div class="wrap">
-    <h2>Our authors</h2>
-    <p class="lede">Zarva House publishes people who do the work: clinicians, educators, and practitioners who can explain hard things plainly.</p>
-    <div class="row">
-      <article class="acard feat">
-        <span class="badge">Featured author</span>
-        <h3>Dr. Dan Boynton</h3>
-        <div class="role">Licensed clinical psychologist</div>
-        <p>Author of the Why Can't I Just..., Made Plain, and What I Tell My Clients series. Dr. Boynton has spent his career in counseling, testing, and assessment with children, adolescents, and adults, and writes the way he talks to clients: plainly and practically.</p>
-        <div class="links"><a href="https://drdanboynton.com">drdanboynton.com</a><a href="#series">See his series</a></div>
-      </article>
-      <article class="acard open">
-        <h3>Write with us</h3>
-        <div class="role">By inquiry only</div>
-        <p>We take on very few new authors, and only in psychology, mental health, parenting, and practical self-help. We look for working professionals with real expertise and a clear, useful book. If that describes you, send a short inquiry.</p>
-        <div class="links"><a href="#contact">How to send an inquiry</a></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<style>
-.author{background:var(--pine);color:#fff}
-.author .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
-.author p{color:#d6e4dd;margin:0 0 16px;max-width:62ch}
-.portrait{aspect-ratio:4/5;border-radius:16px;background:#0f2a24;display:grid;place-items:center;color:#9fb9ae;font-size:15px;text-align:center;padding:20px}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 24px;padding:0;list-style:none}
-.facts li{background:#ffffff14;border-radius:999px;padding:8px 14px;font-size:14px}
-@media(max-width:760px){.author .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:320px}}
-</style>
-<section class="author band" id="about">
-  <div class="wrap">
-    <div class="portrait" aria-hidden="true">
-      <svg viewBox="0 0 120 120" width="60%"><path d="M14 56 60 16l46 40v50H14z" fill="#f2b544"/><rect x="30" y="62" width="14" height="44" fill="#173b33"/><rect x="53" y="62" width="14" height="44" fill="#173b33"/><rect x="76" y="62" width="14" height="44" fill="#173b33"/></svg>
-    </div>
-    <div>
-      <h2>About the press</h2>
-      <ul class="facts">
-        <li>Independent publisher</li>
-        <li>East Texas</li>
-        <li>Est. 2026</li>
-      </ul>
-      <p>Zarva House Publishing publishes psychology and self-help books that explain what is going on in plain language and then give readers something they can use. No jargon, no hype, and no promises a book cannot keep.</p>
-      <p>Our books are written for people living with these struggles and for the parents, partners, and caregivers who want to understand them. We work closely with each author on editing, design, and distribution, so every book meets the same standard.</p>
-      <a class="btn gold" href="#authors">Meet our authors</a>
-    </div>
-  </div>
-</section>
-
-<style>
-.contact .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.contact .head{grid-column:1/-1}
-.box{background:var(--panel);border-radius:14px;padding:24px}
-.box h3{font-size:21px;margin-bottom:8px}
-.box p{margin:0 0 10px;color:var(--soft);font-size:16px}
-.box a{font-weight:600;color:var(--ink);overflow-wrap:anywhere}
-@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="contact band" id="contact">
-  <div class="wrap">
-    <div class="head">
-      <h2>Contact</h2>
-      <p class="lede" style="margin-bottom:8px">For author inquiries, rights and permissions, and bulk orders.</p>
-    </div>
-    <div class="box"><h3>Rights and permissions</h3><p>Permission to quote or reprint, and foreign, translation, and audio rights.</p><a href="mailto:info@zarvahouse.com">info@zarvahouse.com</a></div>
-    <div class="box"><h3>Bulk and clinical orders</h3><p>Copies for practices, schools, agencies, and support groups.</p><a href="mailto:info@zarvahouse.com">info@zarvahouse.com</a></div>
-    <div class="box"><h3>Author inquiries</h3><p>Send a one-page summary of your book and your professional credentials. Please do not send a full manuscript. We take on very few projects and reply only if yours is a fit.</p><a href="mailto:info@zarvahouse.com">info@zarvahouse.com</a></div>
-  </div>
-</section>
-
-<style>
-footer{background:var(--pine2);color:#a9c0b6;font-size:14px;padding:28px max(5vw,16px)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer a{color:#dbe7e1}
-</style>
-<footer>
-  <div class="wrap">
-    <span>&copy; <span id="yr">2026</span> Zarva House Publishing. All rights reserved.</span>
-    <span><a href="https://drdanboynton.com">drdanboynton.com</a></span>
-  </div>
-</footer>
-
-<script>
-{
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const series = [
-    {name:"Why Can't I Just...", by:"Dr. Dan Boynton", tag:"32 titles", color:"#d8673a",
-     text:"Short books on the everyday patterns that keep people stuck, and why willpower alone does not fix them.",
-     list:["Why Can't I Just Calm Down","Why Can't I Just Stop Self-Sabotaging","Why Can't I Just Be On Time?","Why Can't I Just Stop Being Afraid"]},
-    {name:"Made Plain", by:"Dr. Dan Boynton", tag:"Clinical topics in plain language", color:"#2c5d8a",
-     text:"Full guides that turn a diagnosis into something readers and caregivers can understand and work with.",
-     list:["ADHD Made Plain","Adult ADHD Made Plain","OCD Made Plain","Social Anxiety Made Plain","Generalized Anxiety Disorder Made Plain"]},
-    {name:"What I Tell My Clients", by:"Dr. Dan Boynton", tag:"New series", color:"#8b3a52",
-     text:"One important idea per book, explained the way it is explained in the therapy room.",
-     list:["What I Tell My Clients About Grief","What I Tell My Clients About Anger","What I Tell My Clients About Letting Go","What I Tell My Clients About Forgiveness"]}
-  ];
-  document.getElementById('cards').innerHTML = series.map(s => `
-    <article class="card">
-      <div class="top" style="background:${s.color}"><h3>${esc(s.name)}</h3><span>${esc(s.tag)} &middot; by ${esc(s.by)}</span></div>
-      <div class="body"><p>${esc(s.text)}</p><ul>${s.list.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
-    </article>`).join('');
-
-  const books = [
-    {t:"Why Can't I Just Calm Down", s:"Why Can't I Just...", c:"#d8673a"},
-    {t:"Why Can't I Just Be On Time?", s:"Why Can't I Just...", c:"#3b7d6b"},
-    {t:"ADHD Made Plain", s:"Made Plain", c:"#2c5d8a"},
-    {t:"OCD Made Plain", s:"Made Plain", c:"#173b33"},
-    {t:"Social Anxiety Made Plain", s:"Made Plain", c:"#7c2f2a"},
-    {t:"What I Tell My Clients About Grief", s:"What I Tell My Clients", c:"#8b3a52"}
-  ];
-  document.getElementById('grid').innerHTML = books.map(b => `
-    <div class="book">
-      <div class="cover" style="background:${b.c}"><b>${esc(b.t)}</b><small>Dr. Dan Boynton</small></div>
-      <div><div class="t">${esc(b.t)}</div><div class="s">${esc(b.s)}</div></div>
-    </div>`).join('');
-
-  document.getElementById('yr').textContent = new Date().getFullYear();
-}
-</script>
+  </footer>
 </body>
 </html>
